@@ -1,7 +1,7 @@
 
 import { Suspense } from "react";
 import ExperienceContent from "./ExperienceContent";
-import Loading from "@/app/loading";
+import Loading from "@/app/[locale]/loading";
 
 
 type ExpPageProps = {

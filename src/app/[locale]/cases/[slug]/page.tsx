@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import CaseContent from "./CaseContent";
-import Loading from "@/app/loading";
+import Loading from "@/app/[locale]/loading";
 
 type CasePageProps = {
   params: Promise<{

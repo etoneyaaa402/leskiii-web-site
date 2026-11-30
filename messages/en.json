@@ -1,0 +1,69 @@
+{
+  "Navigation": {
+    "home": "home",
+    "cases": "cases",
+    "experience": "experience"
+  },
+  "Footer": {
+    "email": "email",
+    "telegram": "telegram",
+    "phone": "phone",
+    "download": "download my resume"
+  },
+  "Hero": {
+    "name": "volgina olesya",
+    "position": "FullStack Dev + Web-designer",
+    "birthday": "**21 y.o.    __   04/02/2005",
+    "country": "**Minsk    __   Belarus",
+    "tg": "**tg   __     @lesskiii",
+    "check my cases": "check my cases",
+    "experience": "experience"
+  },
+  "About": {
+    "nav": [
+      "education",
+      "languages",
+      "domains",
+      "skills"
+    ],
+    "education": "Belarusian State Technological University, ISIT, 2022/2026",
+    "languages": [
+      { "lang": "Russian - native" },
+      { "lang": "English - B2" }
+    ],
+    "domains": [
+      { "domain": "HR Tech" },
+      { "domain": "3D Printing" },
+      { "domain": "CMS" },
+      { "domain": "E-commerce" },
+      { "domain": "Productivity" },
+      { "domain": "AI" },
+      { "domain": "Healthcare" }
+    ],
+    "skills": [
+      { "skill": "Figma" },
+      { "skill": "3D and graphics" },
+      { "skill": "CMS" },
+      { "skill": "Frontend" },
+      { "skill": "TypeScript" },
+      { "skill": "React" },
+      { "skill": "JavaScript" },
+      { "skill": "Next.js" },
+      { "skill": "Nest.js" },
+      { "skill": "DevOps and tools" },
+      { "skill": "Databases" }
+    ]
+  },
+  "Experinece": {
+    "thumbnail" : "Experience / Selected work",
+    "maint" : "Building things for the",
+    "maini" : "web.",
+    "description" : "A collection of projects and experience showcasing my work with modern web technologies, from responsive interfaces to functional applications."
+  },
+  "Cases" : {
+    "thumbnail" : "Design cases / Selected work",
+    "maint" : "Ideas into",
+    "maini" : "identity.",
+    "description" : "Selected work in branding, digital design, and visual communication — turning concepts into distinctive visual experiences."
+  }
+}
