@@ -43,11 +43,12 @@ export default async function RootLayout({
   return (
     <html lang={locale}>
       <body className="mt-28">
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider
+          locale={locale}
+          messages={messages}
+        >
           <NavMenu />
-
           <main>{children}</main>
-
           <ToTop />
           <Footer />
         </NextIntlClientProvider>
