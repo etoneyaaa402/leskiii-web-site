@@ -1,3 +1,5 @@
+"use client";
+
 import ExperienceGallery from "@/components/experience/ExperienceGallery"
 import { useTranslations } from "next-intl"
 
