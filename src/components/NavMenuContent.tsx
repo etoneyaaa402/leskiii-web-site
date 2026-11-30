@@ -17,8 +17,8 @@ export default function NavMenuContent() {
   const pathname = usePathname();
 
   return (
-    <nav className="fixed top-0 left-0 z-50 w-full bg-white/90 flex flex-row gap-6 justify-center m-6">
-      <ul className="flex flex-row gap-6 justify-center m-6">
+    <nav className="fixed top-0 left-0 z-50 w-full bg-white/90 flex flex-row gap-6 justify-center mb-6">
+      <ul className="flex flex-row gap-6 justify-center ">
         {navLinks.map((link) => {
           const isActive =
             pathname === link.path ||
