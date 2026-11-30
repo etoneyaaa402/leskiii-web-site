@@ -1,3 +1,5 @@
+
+"use client";
 import Button from "../blocks/Button";
 import CopyableText from "../blocks/CopyableText";
 import { useTranslations } from "next-intl";
