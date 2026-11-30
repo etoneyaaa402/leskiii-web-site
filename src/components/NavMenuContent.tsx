@@ -1,7 +1,10 @@
+
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { Link, usePathname } from "@/i18n/navigation";
+import LanguageSwitcher from "./blocks/LanguageSwitcher";
+
 
 const navLinks = [
   { label: "home", path: "/" },
@@ -10,10 +13,11 @@ const navLinks = [
 ];
 
 export default function NavMenuContent() {
+  const t = useTranslations("Navigation");
   const pathname = usePathname();
 
   return (
-    <nav className="fixed top-0 left-0 z-50 w-full bg-white/90 ">
+    <nav className="fixed top-0 left-0 z-50 w-full bg-white/90 flex flex-row gap-6 justify-center m-6">
       <ul className="flex flex-row gap-6 justify-center m-6">
         {navLinks.map((link) => {
           const isActive =
@@ -40,12 +44,13 @@ export default function NavMenuContent() {
                   }
                 `}
               >
-                {link.label}
+                {t(link.label)}
               </Link>
             </li>
           );
         })}
       </ul>
+      <LanguageSwitcher />
     </nav>
   );
 }
