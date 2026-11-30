@@ -1,3 +1,5 @@
+"use client";
+
 import CaseGallery from "@/components/cases/CaseGallery";
 import { useTranslations } from "next-intl";
 
