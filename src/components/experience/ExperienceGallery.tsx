@@ -53,10 +53,3 @@ export default function ExperienceGallery() {
     </section>
   );
 }
-
-
-git @github.com: etoneyaaa402 / leskiii - web - site.git
-
-ssh - keygen - t ed25519 - C "lisionok402@yandex.ru"
-
-yeZEr7ToKpX1adWlNMCyoXZS6Zclr/k8fUOIYHjPY5Q lisionok402@yandex.ru
