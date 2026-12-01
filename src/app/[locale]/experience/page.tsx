@@ -4,7 +4,7 @@ import ExperienceGallery from "@/components/experience/ExperienceGallery"
 import { useTranslations } from "next-intl"
 
 export default function Experience() {
-  const t = useTranslations('Experinece');
+  const t = useTranslations('Experience');
   
   return (
     <div >
