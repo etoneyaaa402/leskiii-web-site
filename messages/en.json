@@ -54,16 +54,71 @@
       { "skill": "Databases" }
     ]
   },
-  "Experinece": {
+  "Experience": {
     "thumbnail" : "Experience / Selected work",
     "maint" : "Building things for the",
     "maini" : "web.",
-    "description" : "A collection of projects and experience showcasing my work with modern web technologies, from responsive interfaces to functional applications."
+    "description" : "A collection of projects and experience showcasing my work with modern web technologies, from responsive interfaces to functional applications.",
+    "back": "Back to experience",
+    "contributions": "Key contributions",
+    "position": "Position",
+    "period": "Period",
+    "technologies": "Technologies",
+    "corporate-website": {
+      "title": "Corporate Website: Headless CMS",
+      "role": "Frontend Developer",
+      "description": "Rebuilt a company's public website using WordPress as a headless CMS and Next.js as the frontend.",
+      "responsibilities": [
+        "Built 10+ service landing pages with Next.js, React, and Tailwind CSS.",
+        "Created 20+ reusable page sections, including FAQ blocks, tabs, case cards, and blog listings.",
+        "Implemented incremental static regeneration triggered by WordPress webhooks.",
+        "Developed custom Gutenberg blocks with ACF, including a case-study block with a metrics table.",
+        "Connected contact and subscription forms using Cloudflare Turnstile and Nodemailer."
+      ]
+    },
+    "ai-candidate-evaluation": {
+      "title": "HR Tech: AI-Assisted Candidate Evaluation",
+      "role": "Full Stack Developer",
+      "description": "Built a system that analyzes interview transcripts and CVs, evaluates candidates against requirements, and returns reports to the hiring workflow.",
+      "responsibilities": [
+        "Built the Fastify API, background workers, and React frontend as the main developer.",
+        "Implemented CV parsing, work-history extraction, interview consistency checks, and LLM-based candidate scoring.",
+        "Added a RAG pipeline using Qdrant and OpenAI embeddings to retrieve similar historical candidates.",
+        "Integrated Linear SDK and webhooks to trigger analysis and post reports to tickets.",
+        "Moved long-running tasks to BullMQ and Redis workers.",
+        "Built dashboards and report-editing interfaces using TanStack, shadcn/ui, Recharts, and Tiptap."
+      ]
+    },
+    "meeting-recorder": {
+      "title": "Productivity Software: AI Meeting Recorder",
+      "role": "Frontend Developer",
+      "description": "Developed the interface for a desktop meeting recorder that supports natural-language questions and source-linked answers.",
+      "responsibilities": [
+        "Built the meeting page, transcript tab, interaction statistics, audio player with waveform, and export interface.",
+        "Implemented settings for privacy, notifications, personal mentions, profile management, and password changes.",
+        "Created the first-run setup wizard.",
+        "Worked with a local search system combining full-text and vector search over transcripts.",
+        "Managed application state with Zustand and added English and Russian localization."
+      ]
+    },
+    "3d-printing-saas": {
+      "title": "E-commerce SaaS: Tools for 3D-Printing Sellers",
+      "role": "Full Stack Developer",
+      "description": "Worked on a subscription platform for 3D-printing sellers with browser-based model configurators and AI-assisted marketplace content generation.",
+      "responsibilities": [
+        "Built five 3D model configurators with real-time previews using Three.js and React Three Fiber.",
+        "Moved computationally intensive geometry operations into Web Workers using WebAssembly.",
+        "Developed utilities for STL parsing, text-to-cross-section generation, and multi-part 3MF assembly.",
+        "Built NestJS endpoints for server-side model assembly and S3 storage.",
+        "Implemented AI-assisted marketplace listing and mockup generation.",
+        "Built landing and pricing pages and integrated subscription checkout with Stripe and PayPal."
+      ]
+    }
   },
   "Cases" : {
     "thumbnail" : "Design cases / Selected work",
     "maint" : "Ideas into",
     "maini" : "identity.",
     "description" : "Selected work in branding, digital design, and visual communication — turning concepts into distinctive visual experiences."
-  }
+  } 
 }
