@@ -8,7 +8,7 @@ export default function HeroPage() {
   const t = useTranslations('Hero');
   return (
     <div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-10 m-6 mb-10">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-10 m-6 mb-10 place-items-center">
         <p className="text-5xl leading-none tracking-tight md:text-7xl lg:text-9xl">{t('name')}</p>
         <img src="/images/me-2.webp" alt="avatar-photo" className="w-100 h-auto"/>
         <div className="text-1xl md:text-2xl lg:text-4xl">
