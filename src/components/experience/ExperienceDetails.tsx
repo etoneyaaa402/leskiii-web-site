@@ -1,5 +1,5 @@
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import type { Experience } from "@/data/experience";
 import Image from "next/image";
 import TechBadge from "../blocks/TechBadge";

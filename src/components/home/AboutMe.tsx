@@ -1,5 +1,6 @@
 "use client";
 import { useTranslations } from "next-intl";
+import TechBadge from "../blocks/TechBadge";
 
 type Language = {
   lang: string;
@@ -16,37 +17,6 @@ type Skill = {
 type Nav = string[];
 
 export default function AboutMe() {
-  // const data = {
-  //   education: "Belarussian State Technological University, ISIT, 2022/2026",
-  //   languages: [
-  //     { lang: "Russian - native" },
-  //     { lang: "English - B2" },
-  //   ],
-  //   domains: [
-  //     { domain: "HR tech" },
-  //     { domain: "3D Printing" },
-  //     { domain: "CMS" },
-  //     { domain: "E-commerce" },
-  //     { domain: "Productivity" },
-  //     { domain: "AI" },
-  //     {domain: "HealthCare"},
-  //   ],
-  //   skills: [
-  //     { skill: "Figma" },
-  //     { skill: "3D and graphics" },
-  //     { skill: "CMS" },
-  //     { skill: "Frontend" },
-  //     { skill: "TypeScript" },
-  //     { skill: "React" },
-  //     { skill: "JS" },
-  //     { skill: "Next.js" },
-  //     { skill: "Nest.js" },
-  //     { skill: "DevOps and tools" },
-  //     {skill: "Databases"},
-  //   ],
-  // };
-  //
-
   const t = useTranslations('About');
 
   const data = {
@@ -58,38 +28,56 @@ export default function AboutMe() {
     };
   
   return (
-    <div className="grid grid-cols-1 md:grid-cols-4 gap-4 px-5 md:px-8 py-8 w-full justify-between items-start">
-      <div className="m-2 grid grid-cols-[120px_1fr] gap-2 md:grid-cols-1">
-        <p className="text-2xl md:text-4xl underline md:mb-5"><i>{data.nav[0]}</i></p>
-        <p className="text-base md:text-lg">{data.education}</p>
+    <div className="grid grid-cols-1 md:grid-cols-4 justify-items-start gap-10 md:gap-6 px-5 md:px-8 py-8 w-full">
+  
+      {/* Education */}
+      <div className="flex flex-col items-start gap-4 md:gap-0">
+        <p className="text-2xl md:text-4xl underline md:mb-5">
+          <i>{data.nav[0]}</i>
+        </p>
+        <p className="text-base md:text-lg">
+          {data.education}
+        </p>
       </div>
   
-      <div className="m-2 grid grid-cols-[120px_1fr] gap-2 md:grid-cols-1">
-        <p className="text-2xl md:text-4xl underline md:mb-5"><i>{data.nav[1]}</i></p>
+      {/* Languages */}
+      <div className="flex flex-col items-start gap-4 md:gap-0">
+        <p className="text-2xl md:text-4xl underline md:mb-5">
+          <i>{data.nav[1]}</i>
+        </p>
         <div>
           {data.languages.map((language, index) => (
-            <p key={index} className="text-base md:text-lg">{language.lang}</p>
+            <p key={index} className="text-base md:text-lg">
+              {language.lang}
+            </p>
           ))}
         </div>
       </div>
-
-      <div className="m-2 grid grid-cols-[120px_1fr] gap-2 md:grid-cols-1">
-        <p className="text-2xl md:text-4xl underline md:mb-5"><i>{data.nav[2]}</i></p>
-        <div className="grid grid-cols-2 items-start justify-items-start">
+  
+      {/* Domains */}
+      <div className="flex flex-col items-start gap-4 md:gap-0">
+        <p className="text-2xl md:text-4xl underline md:mb-5">
+          <i>{data.nav[2]}</i>
+        </p>
+        <div className="flex flex-wrap">
           {data.domains.map((domain, index) => (
-            <p key={index} className="text-base md:text-lg">{domain.domain}</p>
+            <TechBadge key={index} text={domain.domain} />
           ))}
         </div>
       </div>
-
-      <div className="m-2 grid grid-cols-[120px_1fr] gap-2 md:grid-cols-1">
-        <p className="text-2xl md:text-4xl underline md:mb-5"><i>{data.nav[3]}</i></p>
-        <div className="grid grid-cols-2 items-start justify-items-start">
+  
+      {/* Skills */}
+      <div className="flex flex-col items-start gap-4 md:gap-0">
+        <p className="text-2xl md:text-4xl underline md:mb-5">
+          <i>{data.nav[3]}</i>
+        </p>
+        <div className="flex flex-wrap">
           {data.skills.map((s, index) => (
-            <p key={index} className="text-base md:text-lg">{s.skill}</p>
+            <TechBadge key={index} text={s.skill} />
           ))}
         </div>
       </div>
+  
     </div>
   );
 }

@@ -25,7 +25,7 @@ export default function LanguageSwitcher() {
             : 'opacity-40 hover:opacity-100'
         }
       >
-        EN
+        en
       </button>
 
       <span className="opacity-30">/</span>
@@ -38,7 +38,7 @@ export default function LanguageSwitcher() {
             : 'opacity-40 hover:opacity-100'
         }
       >
-        RU
+        ру
       </button>
     </div>
   );
