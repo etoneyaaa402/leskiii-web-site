@@ -5,9 +5,66 @@ import HorizontalScroll from "@/components/blocks/HorizontalScroll";
 
 type CaseDetailsProps = {
   project: DesignCase;
+  content: CaseTranslation;
+  translations: CaseLabels;
 };
 
-export default function CaseDetails({ project }: CaseDetailsProps) {
+type CaseTranslation = {
+  title: string;
+  category: string;
+  description: string;
+
+  goal: {
+    name: string;
+    description: string;
+  };
+
+  users: {
+    name: string;
+    description: string;
+  };
+
+  colorPalette: {
+    name: string;
+    description: string;
+  };
+
+  typography: {
+    name: string;
+    description: string;
+  };
+
+  icons: {
+    name: string;
+    description: string;
+  };
+
+  logo?: {
+    name: string;
+    description: string;
+  };
+
+  result: string;
+};
+
+type CaseLabels = {
+  back: string;
+  about: string;
+  goal: string;
+  audience: string;
+  visualDirection: string;
+  colorPalette: string;
+  typography: string;
+  icons: string;
+  logo: string;
+  finalDesigns: string;
+};
+
+export default function CaseDetails({
+  project,
+  content,
+  translations: t,
+}: CaseDetailsProps) {
   return (
     <main className="mx-auto max-w-6xl px-6 py-10 md:px-12">
 
@@ -22,27 +79,27 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
           height={20}
           className="transition-transform duration-300 group-hover:-translate-x-1"
         />
-        Back to cases
+        {t.back}
       </Link>
 
       <header className="md:mt-10 md:mb-10 mt-8 mb-6">
         <p className="mb-6 text-sm text-neutral-500">
-          {project.category}
+          {content.category}
         </p>
 
         <h1 className="mb-2 text-4xl font-medium tracking-tight md:text-6xl">
-          {project.title}
+          {content.title}
         </h1>
 
         <p className="max-w-2xl text-lg text-neutral-600 md:text-xl">
-          {project.description}
+          {content.description}
         </p>
       </header>
 
       <div className="mb-20 overflow-hidden rounded-b-xl">
         <Image
           src={project.cover}
-          alt={`${project.title} cover`}
+          alt={`${content.title} cover`}
           width={1600}
           height={900}
           priority
@@ -52,34 +109,34 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
 
       <section className="mb-24">
         <h2 className="md:mb-10 mb-8 text-3xl font-medium md:text-4xl">
-          About the project
+          {t.about}
         </h2>
 
         <div className="grid grid-cols-1 md:gap-12 gap-10 md:grid-cols-2">
           <div>
             <p className="md:mb-6 mb-4 text-sm text-neutral-500">
-              Main goal
+              {t.goal}
             </p>
 
             <h3 className="mb-2 text-2xl font-medium">
-              {project.goal.name}
+              {content.goal.name}
             </h3>
 
             <p className="leading-relaxed text-neutral-600">
-              {project.goal.description}
+              {content.goal.description}
             </p>
           </div>
           <div>
             <p className="md:mb-6 mb-4 text-sm text-neutral-500">
-              Target audience
+              {t.audience}
             </p>
 
             <h3 className="mb-2 text-2xl font-medium">
-              {project.users.name}
+              {content.users.name}
             </h3>
 
             <p className="leading-relaxed text-neutral-600">
-              {project.users.description}
+              {content.users.description}
             </p>
           </div>
 
@@ -88,7 +145,7 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
 
       <section className="mb-24">
         <h2 className="text-3xl font-medium md:text-4xl">
-          Visual direction
+          {t.visualDirection}
         </h2>
         <HorizontalScroll>
 
@@ -96,15 +153,15 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
             {/* Color palette */}
             <div className="min-w-[85%] md:min-w-[calc(50%-20px)] snap-start">
               <p className="md:mb-6 mb-4 text-sm text-neutral-500">
-                Color palette
+                {t.colorPalette}
               </p>
 
               <h3 className="mb-2 text-2xl font-medium">
-                {project.colorPalette.name}
+                {content.colorPalette.name}
               </h3>
 
               <p className="leading-relaxed text-neutral-600">
-                {project.colorPalette.description}
+                {content.colorPalette.description}
             </p>
 
             <Image
@@ -119,15 +176,15 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
             {/* Typography */}
             <div className="min-w-[85%] md:min-w-[calc(50%-20px)] snap-start">
               <p className="md:mb-6 mb-4 text-sm text-neutral-500">
-                Typography
+                {t.typography}
               </p>
 
               <h3 className="mb-2 text-2xl font-medium">
-                {project.typography.name}
+                {content.typography.name}
               </h3>
 
               <p className="leading-relaxed text-neutral-600">
-                {project.typography.description}
+                {content.typography.description}
               </p>
 
               <Image
@@ -142,15 +199,15 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
             {/*Icons*/}
             <div className="min-w-[85%] md:min-w-[calc(50%-20px)] snap-start">
               <p className="md:mb-6 mb-4 text-sm text-neutral-500">
-                Icons
+                {t.icons}
               </p>
 
               <h3 className="mb-2 text-2xl font-medium">
-                {project.icons.name}
+                {content.icons.name}
               </h3>
 
               <p className="leading-relaxed text-neutral-600">
-                {project.icons.description}
+                {content.icons.description}
               </p>
 
               <Image
@@ -162,18 +219,18 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
               />
           </div>
 
-          {project.logo && typeof project.logo === 'object' && (
+          {project.logo && typeof content.logo === 'object' && (
             <div className="min-w-[85%] md:min-w-[calc(50%-20px)] snap-start">
               <p className="md:mb-6 mb-4 text-sm text-neutral-500">
-                Logo
+                {t.logo}
               </p>
 
               <h3 className="mb-2 text-2xl font-medium">
-                {project.logo.name}
+                {content.logo.name}
               </h3>
 
               <p className="leading-relaxed text-neutral-600">
-                {project.logo.description}
+                {content.logo.description}
               </p>
 
               <Image
@@ -192,11 +249,11 @@ export default function CaseDetails({ project }: CaseDetailsProps) {
 
       <section className="md:mb-20 mb-10">
         <h2 className="mb-10 text-3xl font-medium md:text-4xl">
-          Final designs
+          {t.finalDesigns}
         </h2>
 
         <p className="leading-relaxed text-neutral-600 mb-5">
-          {project.result}
+          {content.result}
         </p>
         
         <div className="
