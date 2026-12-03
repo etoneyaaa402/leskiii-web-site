@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
 import { hasLocale } from 'next-intl';
 import {
@@ -12,6 +11,7 @@ import { routing } from '@/i18n/routing';
 import NavMenu from '@/components/NavMenu';
 import Footer from '@/components/Footer';
 import ToTop from '@/components/blocks/ToTopButton';
+import CustomCursor from '@/components/blocks/CustomCursor';
 
 import '../globals.css';
 
@@ -47,6 +47,7 @@ export default async function RootLayout({
           locale={locale}
           messages={messages}
         >
+          <CustomCursor />
           <NavMenu />
           <main>{children}</main>
           <ToTop />

@@ -78,3 +78,66 @@ body {
 .loading-dot:nth-child(3) {
   animation-delay: 0.4s;
 }
+
+
+@media (pointer: fine) {
+  body,
+  a,
+  button,
+  input,
+  textarea,
+  select {
+    cursor: none !important;
+  }
+
+  .custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 34px;
+    height: 34px;
+    z-index: 99999;
+    pointer-events: none;
+    transform: translate(-8px, -8px);
+    will-change: left, top;
+  }
+
+  .custom-cursor img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition:
+      opacity 0.2s ease,
+      transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .cursor-default {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  
+  .cursor-hover {
+    opacity: 0;
+    transform: scale(0.7) rotate(8deg);
+  }
+  
+  .custom-cursor.hover .cursor-default {
+    opacity: 0;
+    transform: scale(0.7) rotate(20deg);
+  }
+  
+  .custom-cursor.hover .cursor-hover {
+    opacity: 1;
+    transform: scale(1.15) rotate(-20deg);
+  }
+  
+  .custom-cursor.clicking img {
+    transform: scale(0.85) rotate(0deg);
+  }
+  
+  .custom-cursor.hover.clicking .cursor-hover {
+    transform: scale(0.95) rotate(-12deg);
+  }
+}
