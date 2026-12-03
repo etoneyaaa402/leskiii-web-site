@@ -1,11 +1,15 @@
-"use client"
+"use client";
+
 import CaseCard from "./CaseCard";
 import { useState } from "react";
 import { cases } from "@/data/cases";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 export default function CaseGallery() {
   const [activeSlug, setActiveSlug] = useState<string | null>(null);
+  const t = useTranslations("CaseDetails");
+
   return (
     <section
       className="my-6 overflow-clip"
@@ -30,7 +34,10 @@ export default function CaseGallery() {
                 ${hasActive && !isActive ? "scale-[0.98]" : ""}
               `}
             >
-              <CaseCard project={project} />
+              <CaseCard
+                project={project}
+                content={t.raw(project.slug)}
+              />
             </Link>
           </div>
         );

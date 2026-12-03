@@ -120,5 +120,118 @@
     "maint" : "Ideas into",
     "maini" : "identity.",
     "description" : "Selected work in branding, digital design, and visual communication — turning concepts into distinctive visual experiences."
+  },
+  "CaseDetails": {
+    "back": "Back to cases",
+    "about": "About the project",
+    "goal": "Main goal",
+    "audience": "Target audience",
+    "visualDirection": "Visual direction",
+    "colorPalette": "Color palette",
+    "typography": "Typography",
+    "icons": "Icons",
+    "logo": "Logo",
+    "finalDesigns": "Final designs",
+
+    "email-marketing": {
+      "title": "Email Marketing Design",
+      "category": "Branding",
+      "description": "Email communication system for an educational program on development with the 1C:Enterprise platform.",
+
+      "goal": {
+        "name": "Build brand recognition",
+        "description": "Create a unified email system that accompanies teachers at different stages of their interaction with the educational program, from the first introduction to the beginning of the course."
+      },
+
+      "users": {
+        "name": "Educators and aspiring professionals",
+        "description": "The target audience includes educators who are new to 1C:Enterprise development, as well as experienced teachers looking to enhance their skills and update their knowledge."
+      },
+
+      "colorPalette": {
+        "name": "Modern & Minimal",
+        "description": "A balanced mix of deep blue and green, warm neutrals, and coral accents creates a modern, professional, and welcoming educational identity."
+      },
+
+      "icons": {
+        "name": "Business & Technology",
+        "description": "A collection of blue, flat-design icons representing core business and technology concepts, including microchips, documentation, and organizational structures."
+      },
+
+      "typography": {
+        "name": "Golos Text",
+        "description": "A modern sans-serif typeface with clean geometric forms and balanced proportions. It combines excellent readability with a confident, contemporary, and technology-oriented feel."
+      },
+
+      "result": "The responsive email communication system delivered Academy 1C content seamlessly across mobile and desktop platforms while maintaining readability and a consistent visual identity."
+    },
+
+    "interview-ai-dashboard": {
+      "title": "Interview AI: Automated Candidate Evaluation",
+      "category": "SaaS / HR Tech",
+      "description": "A commercial AI-powered recruitment platform developed to automate candidate evaluation. The system analyzes resumes and interview transcripts, assesses candidate fit against job requirements, and generates structured insights to support data-driven hiring decisions.",
+
+      "goal": {
+        "name": "Objective",
+        "description": "To simplify and accelerate candidate evaluation by transforming unstructured recruitment data into clear, actionable insights. The platform helps hiring teams assess candidate qualifications, identify potential inconsistencies between resumes and interviews, and make more informed hiring decisions."
+      },
+
+      "users": {
+        "name": "Target Audience",
+        "description": "Technical Recruiters, HR Managers, and Hiring Managers who need to evaluate multiple candidates efficiently, compare their qualifications against job requirements, and reduce the time spent on manual resume and interview screening."
+      },
+
+      "colorPalette": {
+        "name": "Color Palette",
+        "description": "A professional and modern palette combining Cerulean Blue for primary actions and interactive elements, Dark Emerald for positive indicators, Eggshell for subtle backgrounds, Onyx for typography, and Red for alerts and negative states."
+      },
+
+      "icons": {
+        "name": "Iconography",
+        "description": "A minimalist icon system designed for clarity and consistency. Icons are placed inside soft, rounded containers and use contextual color accents to distinguish interface elements and make key information easier to scan."
+      },
+
+      "typography": {
+        "name": "Typography",
+        "description": "A clean sans-serif typeface selected for readability and clarity in data-intensive interfaces. A combination of ExtraBold, Medium, and Regular weights creates a clear visual hierarchy across headings, metrics, labels, and supporting information."
+      },
+
+      "logo": {
+        "name": "Logo Identity",
+        "description": "A modern, abstract logo mark constructed with two mirrored, rounded geometric shapes. The design emphasizes symmetry, precision, and a clean tech-focused aesthetic, aligning with the platform's structured and data-driven nature."
+      },
+
+      "result": "The completed commercial product brings resume analysis, interview evaluation, and candidate scoring together in a centralized interface. Integrated into a real recruitment workflow, the system processes candidate data and generates comprehensive evaluation reports in approximately 30–60 seconds. By combining AI-powered insights, consistency checks, and structured reporting, it helps hiring teams reduce manual screening efforts and make more informed decisions. The responsive interface also provides convenient access to candidate data and evaluation results across desktop and mobile devices."
+    },
+    "interview-ai-dashboard": {
+      "title": "Interview AI: Automated Candidate Evaluation",
+      "category": "SaaS / HR Tech",
+      "description": "A commercial AI-powered recruitment platform developed to automate candidate evaluation. The system analyzes resumes and interview transcripts, assesses candidate fit against job requirements, and generates structured insights to support data-driven hiring decisions.",
+      "goal": {
+        "name": "Objective",
+        "description": "To simplify and accelerate the recruitment process by bringing candidate evaluation into one centralized platform. The system combines resume analysis, interview assessment, and AI-powered scoring to help hiring teams make more consistent and informed decisions."
+      },
+      "users": {
+        "name": "Target Audience",
+        "description": "Recruiters, HR managers, and hiring teams who need to evaluate large numbers of candidates efficiently. The platform helps organize candidate information, compare qualifications with job requirements, and identify the most relevant applicants."
+      },
+      "colorPalette": {
+        "name": "Color Palette",
+        "description": "A restrained palette built around Cerulean Blue, Dark Emerald, Eggshell, and Onyx. Bright accent colors highlight important interface elements, while red is reserved for alerts and potential inconsistencies. The palette creates a professional visual identity without overwhelming the information."
+      },
+      "typography": {
+        "name": "Typography",
+        "description": "A clean and highly readable typographic system designed for information-dense interfaces. Clear hierarchy, consistent sizing, and balanced spacing make candidate profiles, evaluation results, and analytical data easy to scan."
+      },
+      "icons": {
+        "name": "Iconography",
+        "description": "A consistent set of minimal interface icons used to support navigation, communicate actions, and make complex workflows easier to understand. The icons complement the interface without competing with its data."
+      },
+      "logo": {
+        "name": "Logo Identity",
+        "description": "A minimal visual identity created to reflect the product's focus on artificial intelligence, recruitment, and structured candidate evaluation. The logo is designed to remain recognizable across the platform and its different interface contexts."
+      },
+      "result": "The completed commercial product brings resume analysis, interview evaluation, and candidate scoring together in a centralized interface. It processes candidate data and generates structured reports in approximately 30–60 seconds, including AI-powered insights and consistency checks. The platform has supported the evaluation of more than 100 vacancies and candidates, with responsive interfaces adapted for both desktop and mobile use."
+    }
   } 
 }
