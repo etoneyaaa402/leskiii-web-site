@@ -141,3 +141,9 @@ body {
     transform: scale(0.95) rotate(-12deg);
   }
 }
+
+@media (hover: none) {
+    .custom-cursor {
+      display: none !important;
+    }
+}

@@ -11,30 +11,32 @@ export default function CustomCursor() {
   const [isClicking, setIsClicking] = useState(false);
 
   useEffect(() => {
+    if (window.matchMedia("(hover: none)").matches) return;
+  
     const handleMouseMove = (e: MouseEvent) => {
       setPosition({ x: e.clientX, y: e.clientY });
       setVisible(true);
-
+  
       const target = e.target as HTMLElement;
-
+  
       setIsHovering(
         !!target.closest(
           'a, button, input, select, textarea, [role="button"], [data-cursor="hover"]'
         )
       );
     };
-
+  
     const handleMouseDown = () => setIsClicking(true);
     const handleMouseUp = () => setIsClicking(false);
     const handleMouseLeave = () => setVisible(false);
     const handleMouseEnter = () => setVisible(true);
-
+  
     window.addEventListener("mousemove", handleMouseMove);
     window.addEventListener("mousedown", handleMouseDown);
     window.addEventListener("mouseup", handleMouseUp);
     document.addEventListener("mouseleave", handleMouseLeave);
     document.addEventListener("mouseenter", handleMouseEnter);
-
+  
     return () => {
       window.removeEventListener("mousemove", handleMouseMove);
       window.removeEventListener("mousedown", handleMouseDown);
