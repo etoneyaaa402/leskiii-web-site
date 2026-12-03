@@ -13,6 +13,7 @@ export default function LanguageSwitcher() {
     router.replace(pathname, {
       locale: nextLocale
     });
+    router.refresh();
   };
 
   return (
